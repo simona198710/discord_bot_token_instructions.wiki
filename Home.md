@@ -21,6 +21,6 @@ Creating a bot user in discord is really easy!
 
 # Fetching your bot's token
 
-Once you've already created a bot, you can access the bot's page on the developer portal, and under the "Bot" tab again, use the "Click to Reveal Token" button under your bot username – alternatively, simply click "Copy" and the token will be copied to your clipboard directly. This token can then be embedded in your `config.json` file for `discord-irc`. Note that **this token should be kept private**, and must be reset if it is leaked – see "[Token security](#token-security)" for more information.
+Once you've already created a bot, you can access the bot's page on the developer portal, and under the "Bot" tab again, use the "Click to Reveal Token" button under your bot username – alternatively, simply click "Copy" and the token will be copied to your clipboard directly. This token can then be embedded in your `config.json` file for `discord-irc`. Note that **this token should be kept private**, and must be regenerated if it is leaked. Do not upload it to Github.
 
 ![After adding the bot successfully, the bot page will now show a section for the token, with "copy" and "regenerate" buttons](https://i.imgur.com/D3xcdzZ.png)
