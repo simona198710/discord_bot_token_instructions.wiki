@@ -20,10 +20,11 @@ Creating a bot user in discord is really easy!
    ![The confirmation popup warns that this action is irrevocable, and presents a choice between "Nevermind" and "Yes, do it!" to continue with the action](https://i.imgur.com/Z4cIBkO.png)
 
 # Disable public bot
-To prevent other servers to join your bot you need to make sure public bot is disabled.
+To prevent other servers to joining your bot you need to make sure public bot is disabled.
+Don't keep this enabled unless told to.
 
 # Enable intents
-For the permission system to work properly, make sure members intent is enabled
+For the permission system to work properly, make sure members intent is enabled, else the bot will show an error message on startup.
 
 # Fetching your bot's token
 
