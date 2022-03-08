@@ -19,6 +19,12 @@ Creating a bot user in discord is really easy!
    ![The "bot" button is under "settings" on the left sidebar, and the "add bot" button can be found in the "Build-A-Bot" panel](https://i.imgur.com/fXPj4zS.png)
    ![The confirmation popup warns that this action is irrevocable, and presents a choice between "Nevermind" and "Yes, do it!" to continue with the action](https://i.imgur.com/Z4cIBkO.png)
 
+# Disable public bot
+To prevent other servers to join your bot you need to make sure public bot is disabled.
+
+# Enable intents
+For the permission system to work properly, make sure members intent is enabled
+
 # Fetching your bot's token
 
 Once you've already created a bot, you can access the bot's page on the developer portal, and under the "Bot" tab again, use the "Click to Reveal Token" button under your bot username – alternatively, simply click "Copy" and the token will be copied to your clipboard directly. Note that **this token should be kept private**, and must be regenerated if it is leaked. Do not upload it to Github.
