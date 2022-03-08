@@ -25,6 +25,7 @@ Don't keep this enabled unless told to.
 
 # Enable intents
 For the permission system to work properly, make sure members intent is enabled, else the bot will show an error message on startup.
+(https://i.imgur.com/KgmQ5yd.png)
 
 # Fetching your bot's token
 
