@@ -31,4 +31,5 @@ Don't keep this enabled unless told to.
 
 # Enable intents
 For the permission system to work properly, make sure members intent is enabled, else the bot will show an error message on startup.
+Some bots will also need Message Content Intent, please enable this if requested, its right below the members intent.
 ![Right below where you got the token](https://i.imgur.com/KgmQ5yd.png)
